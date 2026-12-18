@@ -1,0 +1,95 @@
+{
+  "today": "2026-12-18",
+  "items": [
+    {
+      "name": "rice",
+      "qty": 4,
+      "unit": "kg",
+      "min_qty": 2,
+      "category": "grains",
+      "unit_price": 6.0,
+      "expires": "2027-06-30"
+    },
+    {
+      "name": "beans",
+      "qty": 1,
+      "unit": "kg",
+      "min_qty": 2,
+      "category": "grains",
+      "unit_price": 8.0,
+      "expires": "2027-03-15"
+    },
+    {
+      "name": "coffee",
+      "qty": 500,
+      "unit": "g",
+      "min_qty": 500,
+      "category": "drinks",
+      "unit_price": 0.04,
+      "expires": "2026-12-25"
+    },
+    {
+      "name": "olive oil",
+      "qty": 1,
+      "unit": "l",
+      "min_qty": 1,
+      "category": "oils",
+      "unit_price": 32.0,
+      "expires": "2027-09-01"
+    },
+    {
+      "name": "milk",
+      "qty": 2,
+      "unit": "l",
+      "min_qty": 2,
+      "category": "dairy",
+      "unit_price": 5.5,
+      "expires": "2026-12-20"
+    },
+    {
+      "name": "yogurt",
+      "qty": 4,
+      "unit": "un",
+      "min_qty": 2,
+      "category": "dairy",
+      "unit_price": 3.0,
+      "expires": "2026-12-15"
+    },
+    {
+      "name": "flour",
+      "qty": 800,
+      "unit": "g",
+      "min_qty": 1000,
+      "category": "grains",
+      "unit_price": 0.006,
+      "expires": "2027-02-10"
+    },
+    {
+      "name": "sugar",
+      "qty": 1,
+      "unit": "kg",
+      "min_qty": 1,
+      "category": "baking",
+      "unit_price": 4.5,
+      "expires": "2027-12-01"
+    },
+    {
+      "name": "canned tomato",
+      "qty": 3,
+      "unit": "un",
+      "min_qty": 4,
+      "category": "cans",
+      "unit_price": 6.0,
+      "expires": "2027-08-20"
+    },
+    {
+      "name": "pasta",
+      "qty": 2,
+      "unit": "kg",
+      "min_qty": 1,
+      "category": "grains",
+      "unit_price": 7.0,
+      "expires": "2026-12-24"
+    }
+  ]
+}
