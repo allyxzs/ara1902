@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 630" font-family="sans-serif">
+<rect width="760" height="630" fill="#0b1220"/>
+<text x="32" y="44" fill="#eef4fb" font-size="24" font-weight="bold">ARA 1902 · days to expiry</text>
+<text x="32" y="92" fill="#c8d6e4" font-size="16">yogurt</text>
+<rect x="240" y="72" width="6.0" height="26" rx="13" fill="#f87171"/>
+<text x="258.0" y="92" fill="#eef4fb" font-size="16" font-weight="bold">-3 d</text>
+<text x="32" y="146" fill="#c8d6e4" font-size="16">milk</text>
+<rect x="240" y="126" width="8.4" height="26" rx="13" fill="#fbbf24"/>
+<text x="260.4" y="146" fill="#eef4fb" font-size="16" font-weight="bold">2 d</text>
+<text x="32" y="200" fill="#c8d6e4" font-size="16">pasta</text>
+<rect x="240" y="180" width="25.3" height="26" rx="13" fill="#fbbf24"/>
+<text x="277.3" y="200" fill="#eef4fb" font-size="16" font-weight="bold">6 d</text>
+<text x="32" y="254" fill="#c8d6e4" font-size="16">coffee</text>
+<rect x="240" y="234" width="29.6" height="26" rx="13" fill="#fbbf24"/>
+<text x="281.6" y="254" fill="#eef4fb" font-size="16" font-weight="bold">7 d</text>
+<text x="32" y="308" fill="#c8d6e4" font-size="16">flour</text>
+<rect x="240" y="288" width="228.0" height="26" rx="13" fill="#4ade80"/>
+<text x="480.0" y="308" fill="#eef4fb" font-size="16" font-weight="bold">54 d</text>
+<text x="32" y="362" fill="#c8d6e4" font-size="16">beans</text>
+<rect x="240" y="342" width="367.3" height="26" rx="13" fill="#4ade80"/>
+<text x="619.3" y="362" fill="#eef4fb" font-size="16" font-weight="bold">87 d</text>
+<text x="32" y="416" fill="#c8d6e4" font-size="16">rice</text>
+<rect x="240" y="396" width="380.0" height="26" rx="13" fill="#4ade80"/>
+<text x="632.0" y="416" fill="#eef4fb" font-size="16" font-weight="bold">194 d</text>
+<text x="32" y="470" fill="#c8d6e4" font-size="16">canned tomato</text>
+<rect x="240" y="450" width="380.0" height="26" rx="13" fill="#4ade80"/>
+<text x="632.0" y="470" fill="#eef4fb" font-size="16" font-weight="bold">245 d</text>
+<text x="32" y="524" fill="#c8d6e4" font-size="16">olive oil</text>
+<rect x="240" y="504" width="380.0" height="26" rx="13" fill="#4ade80"/>
+<text x="632.0" y="524" fill="#eef4fb" font-size="16" font-weight="bold">257 d</text>
+<text x="32" y="578" fill="#c8d6e4" font-size="16">sugar</text>
+<rect x="240" y="558" width="380.0" height="26" rx="13" fill="#4ade80"/>
+<text x="632.0" y="578" fill="#eef4fb" font-size="16" font-weight="bold">348 d</text>
+</svg>
